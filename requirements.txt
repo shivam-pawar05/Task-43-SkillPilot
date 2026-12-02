@@ -1,0 +1,3 @@
+# SQLite support is built into Python.
+# Optional Oracle support: uncomment/install with `pip install oracledb`
+# oracledb>=2.0.0
